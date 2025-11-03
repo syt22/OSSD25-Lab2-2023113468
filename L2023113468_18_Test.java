@@ -50,8 +50,9 @@ class Solution {
         return answer;
     }
 }
-
-public class Main {
+//测试例子：数组1，2，3，4，5，6
+//输出：[720, 360, 240, 180, 144, 120]
+public class L2023113468_18_Test {
     public static void main(String[] args) {
         Solution s = new Solution();
 
